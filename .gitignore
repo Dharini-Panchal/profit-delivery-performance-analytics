@@ -1,0 +1,16 @@
+# Raw and processed data (download instructions are in data/README.md)
+data/raw/*
+data/processed/*.csv
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Office temp files
+~$*.xlsx
+
+# OS files
+.DS_Store
+Thumbs.db
