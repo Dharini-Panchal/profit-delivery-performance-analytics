@@ -32,7 +32,7 @@ _To be completed as each stage is built._
 
 ## Limitations
 _To be documented honestly (Day 12)._
-Also create data/README.md:
+
 # Data source
 Dataset: DataCo Smart Supply Chain for Big Data Analysis (Kaggle)
 Link: https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis
